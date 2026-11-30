@@ -1,0 +1,453 @@
+Sample_ID;Best_Hit_ARO;Drug Class;Resistance Mechanism;Cut_Off;Best_Identities;Percentage Length of Reference Sequence;Tool
+EC01;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;93.07;100.0;CARD/RGI
+EC01;gadW;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.42;100.0;CARD/RGI
+EC01;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC01;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC01;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC01;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.48;100.0;CARD/RGI
+EC01;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.64;100.0;CARD/RGI
+EC01;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC01;TolC;"macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.8;99.6;CARD/RGI
+EC01;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC01;emrB;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.8;100.0;CARD/RGI
+EC01;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC01;emrR;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.43;100.0;CARD/RGI
+EC01;acrD;aminoglycoside antibiotic;antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC01;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;96.66;100.0;CARD/RGI
+EC01;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;emrK;tetracycline antibiotic;antibiotic efflux;Strict;98.86;110.26;CARD/RGI
+EC01;emrY;tetracycline antibiotic;antibiotic efflux;Strict;99.8;100.0;CARD/RGI
+EC01;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.7;99.82;CARD/RGI
+EC01;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.38;100.0;CARD/RGI
+EC01;YojI;peptide antibiotic;antibiotic efflux;Strict;98.54;100.0;CARD/RGI
+EC01;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;98.73;100.0;CARD/RGI
+EC01;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC01;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;98.8;100.0;CARD/RGI
+EC01;ugd;peptide antibiotic;antibiotic target alteration;Strict;99.74;100.0;CARD/RGI
+EC01;Escherichia coli emrE;macrolide antibiotic;antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC01;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC01;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC01;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Strict;99.21;100.0;CARD/RGI
+EC01;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;mdtG;phosphonic acid antibiotic;antibiotic efflux;Strict;99.75;100.0;CARD/RGI
+EC01;msbA;nitroimidazole antibiotic;antibiotic efflux;Strict;99.66;100.0;CARD/RGI
+EC01;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.07;100.0;CARD/RGI
+EC01;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.55;100.0;CARD/RGI
+EC01;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.75;100.0;CARD/RGI
+EC01;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC01;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.56;100.0;CARD/RGI
+EC01;EC-5;cephalosporin;antibiotic inactivation;Strict;98.94;100.0;CARD/RGI
+EC01;eptA;peptide antibiotic;antibiotic target alteration;Strict;98.17;100.0;CARD/RGI
+EC01;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.54;100.0;CARD/RGI
+EC01;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.54;100.0;CARD/RGI
+EC01;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.16;100.0;CARD/RGI
+EC01;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC01;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC01;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.29;96.39;CARD/RGI
+EC01;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC01;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;96.23;100.0;CARD/RGI
+EC01;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;97.92;100.0;CARD/RGI
+EC01;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC01;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;99.35;100.0;CARD/RGI
+EC01;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC02;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;93.43;100.0;CARD/RGI
+EC02;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC02;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC02;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC02;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC02;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;98.96;100.0;CARD/RGI
+EC02;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC02;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC02;TolC;"macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.8;99.6;CARD/RGI
+EC02;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC02;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC02;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;acrD;aminoglycoside antibiotic;antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC02;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;96.74;100.0;CARD/RGI
+EC02;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.43;110.26;CARD/RGI
+EC02;emrY;tetracycline antibiotic;antibiotic efflux;Strict;99.8;100.0;CARD/RGI
+EC02;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.88;99.82;CARD/RGI
+EC02;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.38;100.0;CARD/RGI
+EC02;YojI;peptide antibiotic;antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC02;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC02;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC02;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;98.8;109.64;CARD/RGI
+EC02;ugd;peptide antibiotic;antibiotic target alteration;Strict;98.2;100.0;CARD/RGI
+EC02;Escherichia coli emrE;macrolide antibiotic;antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC02;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC02;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC02;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC02;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.75;100.0;CARD/RGI
+EC02;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;msbA;nitroimidazole antibiotic;antibiotic efflux;Strict;99.66;100.0;CARD/RGI
+EC02;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.59;100.0;CARD/RGI
+EC02;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.56;100.0;CARD/RGI
+EC02;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.75;100.0;CARD/RGI
+EC02;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC02;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.68;100.0;CARD/RGI
+EC02;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.56;100.0;CARD/RGI
+EC02;EC-8;cephalosporin;antibiotic inactivation;Strict;97.88;102.92;CARD/RGI
+EC02;eptA;peptide antibiotic;antibiotic target alteration;Strict;96.89;100.0;CARD/RGI
+EC02;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.13;100.0;CARD/RGI
+EC02;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.24;100.0;CARD/RGI
+EC02;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.75;100.0;CARD/RGI
+EC02;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC02;MCR-1.1;peptide antibiotic;antibiotic target alteration;Perfect;100.0;100.0;CARD/RGI
+EC02;APH(3')-Ia;aminoglycoside antibiotic;antibiotic inactivation;Strict;98.52;100.0;CARD/RGI
+EC02;sul3;sulfonamide antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC02;dfrA14;diaminopyrimidine antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC02;tet(A);tetracycline antibiotic;antibiotic efflux;Strict;99.75;94.1;CARD/RGI
+EC02;APH(6)-Id;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.64;100.0;CARD/RGI
+EC02;APH(3'')-Ib;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.63;100.0;CARD/RGI
+EC02;sul2;sulfonamide antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC02;TEM-1;"monobactam; cephalosporin; penicillin beta-lactam";antibiotic inactivation;Perfect;100.0;100.0;CARD/RGI
+EC02;AAC(3)-IId;aminoglycoside antibiotic;antibiotic inactivation;Perfect;100.0;100.0;CARD/RGI
+EC02;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC02;Escherichia coli gyrA conferring resistance to fluoroquinolones;fluoroquinolone antibiotic;antibiotic target alteration;Strict;99.77;100.0;CARD/RGI
+EC02;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC02;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC02;Escherichia coli cyaA with mutation conferring resistance to fosfomycin;phosphonic acid antibiotic;antibiotic target alteration;Strict;99.29;100.0;CARD/RGI
+EC02;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;96.23;100.0;CARD/RGI
+EC02;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC02;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.6;100.0;CARD/RGI
+EC02;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.05;100.0;CARD/RGI
+EC02;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC03;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.36;100.0;CARD/RGI
+EC03;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC03;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;kdpE;aminoglycoside antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.07;100.0;CARD/RGI
+EC03;msbA;nitroimidazole antibiotic;antibiotic efflux;Strict;99.83;100.0;CARD/RGI
+EC03;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC03;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC03;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC03;ugd;peptide antibiotic;antibiotic target alteration;Strict;99.23;100.0;CARD/RGI
+EC03;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;99.52;109.64;CARD/RGI
+EC03;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC03;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC03;YojI;peptide antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;PmrF;peptide antibiotic;antibiotic target alteration;Perfect;100.0;100.0;CARD/RGI
+EC03;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.7;99.82;CARD/RGI
+EC03;emrY;tetracycline antibiotic;antibiotic efflux;Strict;99.22;100.0;CARD/RGI
+EC03;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.58;98.58;CARD/RGI
+EC03;acrD;aminoglycoside antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC03;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC03;bacA;peptide antibiotic;antibiotic target alteration;Perfect;100.0;100.0;CARD/RGI
+EC03;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC03;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC03;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.8;100.0;CARD/RGI
+EC03;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC03;eptA;peptide antibiotic;antibiotic target alteration;Perfect;100.0;100.0;CARD/RGI
+EC03;EC-15;cephalosporin;antibiotic inactivation;Strict;98.41;100.0;CARD/RGI
+EC03;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.52;102.2;CARD/RGI
+EC03;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC03;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC03;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC03;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC03;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC03;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;96.23;100.0;CARD/RGI
+EC03;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC03;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC04;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC04;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC04;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC04;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC04;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC04;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.55;100.0;CARD/RGI
+EC04;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC04;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC04;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC04;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;acrD;aminoglycoside antibiotic;antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC04;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;98.25;100.0;CARD/RGI
+EC04;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.43;110.26;CARD/RGI
+EC04;emrY;tetracycline antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;ArnT;peptide antibiotic;antibiotic target alteration;Strict;64.07;99.82;CARD/RGI
+EC04;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.38;100.0;CARD/RGI
+EC04;YojI;peptide antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.51;100.0;CARD/RGI
+EC04;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.62;100.0;CARD/RGI
+EC04;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;98.07;100.0;CARD/RGI
+EC04;ugd;peptide antibiotic;antibiotic target alteration;Strict;99.23;100.0;CARD/RGI
+EC04;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;81.36;100.83;CARD/RGI
+EC04;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;83.49;100.0;CARD/RGI
+EC04;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC04;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;msbA;nitroimidazole antibiotic;antibiotic efflux;Strict;99.83;100.0;CARD/RGI
+EC04;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.83;100.0;CARD/RGI
+EC04;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.11;100.0;CARD/RGI
+EC04;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC04;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC04;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.73;100.0;CARD/RGI
+EC04;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.29;100.0;CARD/RGI
+EC04;Escherichia coli ampC beta-lactamase;"cephalosporin; penicillin beta-lactam";antibiotic inactivation;Strict;98.94;100.0;CARD/RGI
+EC04;eptA;peptide antibiotic;antibiotic target alteration;Perfect;100.0;100.0;CARD/RGI
+EC04;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC04;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.83;100.0;CARD/RGI
+EC04;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.36;100.0;CARD/RGI
+EC04;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC04;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC04;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC04;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;96.23;100.0;CARD/RGI
+EC04;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC04;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC04;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;99.35;100.0;CARD/RGI
+EC04;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC05;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;98.54;100.0;CARD/RGI
+EC05;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC05;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC05;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC05;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.55;100.0;CARD/RGI
+EC05;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC05;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC05;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC05;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;acrD;aminoglycoside antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.0;100.0;CARD/RGI
+EC05;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.43;110.26;CARD/RGI
+EC05;emrY;tetracycline antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.88;99.82;CARD/RGI
+EC05;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.69;100.0;CARD/RGI
+EC05;YojI;peptide antibiotic;antibiotic efflux;Strict;99.45;100.0;CARD/RGI
+EC05;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC05;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC05;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;99.28;100.0;CARD/RGI
+EC05;ugd;peptide antibiotic;antibiotic target alteration;Strict;98.71;100.0;CARD/RGI
+EC05;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC05;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC05;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC05;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC05;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;msbA;nitroimidazole antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.59;100.0;CARD/RGI
+EC05;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.11;100.0;CARD/RGI
+EC05;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC05;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC05;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.04;100.0;CARD/RGI
+EC05;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.56;100.0;CARD/RGI
+EC05;EC-14;cephalosporin;antibiotic inactivation;Strict;98.67;100.0;CARD/RGI
+EC05;eptA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC05;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC05;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.54;100.0;CARD/RGI
+EC05;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC05;tet(A);tetracycline antibiotic;antibiotic efflux;Strict;99.74;94.1;CARD/RGI
+EC05;sul2;sulfonamide antibiotic;antibiotic target replacement;Strict;99.63;100.0;CARD/RGI
+EC05;APH(3'')-Ib;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.63;100.0;CARD/RGI
+EC05;APH(6)-Id;aminoglycoside antibiotic;antibiotic inactivation;Strict;100.0;91.73;CARD/RGI
+EC05;APH(3')-Ia;aminoglycoside antibiotic;antibiotic inactivation;Strict;98.52;100.0;CARD/RGI
+EC05;TEM-1;"monobactam; cephalosporin; penicillin beta-lactam";antibiotic inactivation;Perfect;100.0;100.0;CARD/RGI
+EC05;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC05;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC05;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC05;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;95.82;100.0;CARD/RGI
+EC05;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC05;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC05;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC05;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC06;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.54;100.0;CARD/RGI
+EC06;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC06;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;eptA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC06;EC-14;cephalosporin;antibiotic inactivation;Strict;98.67;100.0;CARD/RGI
+EC06;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.8;100.0;CARD/RGI
+EC06;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.73;100.0;CARD/RGI
+EC06;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC06;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC06;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;98.66;100.0;CARD/RGI
+EC06;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.59;100.0;CARD/RGI
+EC06;msbA;nitroimidazole antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC06;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC06;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC06;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC06;ugd;peptide antibiotic;antibiotic target alteration;Strict;98.71;100.0;CARD/RGI
+EC06;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;99.04;100.0;CARD/RGI
+EC06;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC06;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC06;YojI;peptide antibiotic;antibiotic efflux;Strict;99.45;100.0;CARD/RGI
+EC06;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.69;100.0;CARD/RGI
+EC06;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.7;99.82;CARD/RGI
+EC06;emrY;tetracycline antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.43;110.26;CARD/RGI
+EC06;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.08;100.0;CARD/RGI
+EC06;acrD;aminoglycoside antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC06;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC06;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC06;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.55;100.0;CARD/RGI
+EC06;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC06;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC06;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC06;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC06;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC06;sul2;sulfonamide antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC06;APH(3'')-Ib;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.63;100.0;CARD/RGI
+EC06;APH(6)-Id;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.64;100.0;CARD/RGI
+EC06;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC06;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC06;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC06;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC06;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC06;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC06;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC06;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;95.82;100.0;CARD/RGI
+EC07;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.54;100.0;CARD/RGI
+EC07;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC07;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;eptA;peptide antibiotic;antibiotic target alteration;Strict;99.63;102.74;CARD/RGI
+EC07;EC-14;cephalosporin;antibiotic inactivation;Strict;98.67;102.92;CARD/RGI
+EC07;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.8;100.0;CARD/RGI
+EC07;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.04;100.0;CARD/RGI
+EC07;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC07;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC07;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.11;100.0;CARD/RGI
+EC07;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.59;100.0;CARD/RGI
+EC07;tet(B);tetracycline antibiotic;antibiotic efflux;Strict;99.5;100.0;CARD/RGI
+EC07;APH(3'')-Ib;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.63;100.0;CARD/RGI
+EC07;APH(6)-Id;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.64;100.0;CARD/RGI
+EC07;sul2;sulfonamide antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC07;msbA;nitroimidazole antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;mdtG;phosphonic acid antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC07;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC07;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC07;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC07;ugd;peptide antibiotic;antibiotic target alteration;Strict;99.23;100.0;CARD/RGI
+EC07;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;99.28;100.0;CARD/RGI
+EC07;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.42;100.0;CARD/RGI
+EC07;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC07;YojI;peptide antibiotic;antibiotic efflux;Strict;99.27;100.0;CARD/RGI
+EC07;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.69;100.0;CARD/RGI
+EC07;ArnT;peptide antibiotic;antibiotic target alteration;Strict;63.88;99.82;CARD/RGI
+EC07;emrY;tetracycline antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.43;110.26;CARD/RGI
+EC07;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;99.08;100.0;CARD/RGI
+EC07;acrD;aminoglycoside antibiotic;antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC07;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC07;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC07;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC07;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.55;100.0;CARD/RGI
+EC07;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.61;100.0;CARD/RGI
+EC07;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC07;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC07;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;98.18;100.0;CARD/RGI
+EC07;cpxA;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC07;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC07;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;52.93;96.39;CARD/RGI
+EC07;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC07;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
+EC07;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC07;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;100.0;100.0;CARD/RGI
+EC07;tetR;tetracycline antibiotic;"antibiotic target alteration; antibiotic efflux";Strict;100.0;99.52;CARD/RGI
+EC07;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC07;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;95.82;100.0;CARD/RGI
+EC08;gadX;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;93.07;100.0;CARD/RGI
+EC08;mdtF;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.81;100.0;CARD/RGI
+EC08;mdtE;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.74;100.0;CARD/RGI
+EC08;CRP;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam";antibiotic efflux;Strict;99.52;100.0;CARD/RGI
+EC08;AcrF;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;99.23;100.0;CARD/RGI
+EC08;AcrE;"fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam";antibiotic efflux;Strict;98.7;100.0;CARD/RGI
+EC08;AcrS;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.09;100.0;CARD/RGI
+EC08;bacA;peptide antibiotic;antibiotic target alteration;Strict;99.63;100.0;CARD/RGI
+EC08;rsmA;"fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic";antibiotic efflux;Strict;85.25;100.0;CARD/RGI
+EC08;emrB;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;emrA;fluoroquinolone antibiotic;antibiotic efflux;Strict;99.49;100.0;CARD/RGI
+EC08;emrR;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;acrD;aminoglycoside antibiotic;antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC08;evgS;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Strict;97.83;100.0;CARD/RGI
+EC08;evgA;"macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;emrK;tetracycline antibiotic;antibiotic efflux;Strict;99.15;110.26;CARD/RGI
+EC08;emrY;tetracycline antibiotic;antibiotic efflux;Strict;99.8;100.0;CARD/RGI
+EC08;ArnT;peptide antibiotic;antibiotic target alteration;Strict;64.25;99.82;CARD/RGI
+EC08;PmrF;peptide antibiotic;antibiotic target alteration;Strict;99.69;100.0;CARD/RGI
+EC08;YojI;peptide antibiotic;antibiotic efflux;Strict;99.09;100.0;CARD/RGI
+EC08;mdtC;aminocoumarin antibiotic;antibiotic efflux;Strict;99.51;100.0;CARD/RGI
+EC08;mdtB;aminocoumarin antibiotic;antibiotic efflux;Strict;99.71;100.0;CARD/RGI
+EC08;mdtA;aminocoumarin antibiotic;antibiotic efflux;Strict;99.76;109.64;CARD/RGI
+EC08;ugd;peptide antibiotic;antibiotic target alteration;Strict;99.23;100.0;CARD/RGI
+EC08;CTX-M-1;cephalosporin;antibiotic inactivation;Perfect;100.0;100.0;CARD/RGI
+EC08;H-NS;"macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic";antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;marA;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic efflux; reduced permeability to antibiotic";Perfect;100.0;100.0;CARD/RGI
+EC08;Klebsiella pneumoniae KpnF;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;84.4;100.0;CARD/RGI
+EC08;Klebsiella pneumoniae KpnE;"macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;82.2;100.83;CARD/RGI
+EC08;mdtH;fluoroquinolone antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;msbA;nitroimidazole antibiotic;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;Escherichia coli mdfA;"tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;96.1;100.0;CARD/RGI
+EC08;kdpE;aminoglycoside antibiotic;antibiotic efflux;Strict;99.56;100.0;CARD/RGI
+EC08;Escherichia coli acrA;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.75;100.0;CARD/RGI
+EC08;acrB;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.9;100.0;CARD/RGI
+EC08;vanG;glycopeptide antibiotic;antibiotic target alteration;Strict;38.23;104.3;CARD/RGI
+EC08;leuO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.04;100.0;CARD/RGI
+EC08;mdtM;"fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.8;100.0;CARD/RGI
+EC08;EC-8;cephalosporin;antibiotic inactivation;Strict;98.41;100.0;CARD/RGI
+EC08;eptA;peptide antibiotic;antibiotic target alteration;Strict;99.45;100.0;CARD/RGI
+EC08;mdtN;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;99.42;100.0;CARD/RGI
+EC08;mdtO;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;97.95;100.0;CARD/RGI
+EC08;mdtP;"nucleoside antibiotic; disinfecting agents and antiseptics";antibiotic efflux;Strict;98.16;100.0;CARD/RGI
+EC08;dfrA1;diaminopyrimidine antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC08;aadA;aminoglycoside antibiotic;antibiotic inactivation;Strict;99.61;98.48;CARD/RGI
+EC08;qacEdelta1;disinfecting agents and antiseptics;antibiotic efflux;Perfect;100.0;100.0;CARD/RGI
+EC08;sul1;sulfonamide antibiotic;antibiotic target replacement;Perfect;100.0;100.0;CARD/RGI
+EC08;tet(A);tetracycline antibiotic;antibiotic efflux;Strict;99.74;94.1;CARD/RGI
+EC08;TEM-1;"monobactam; cephalosporin; penicillin beta-lactam";antibiotic inactivation;Perfect;100.0;100.0;CARD/RGI
+EC08;Escherichia coli UhpT with mutation conferring resistance to fosfomycin;phosphonic acid antibiotic;antibiotic target alteration;Strict;99.78;100.0;CARD/RGI
+EC08;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC08;Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics;"cephalosporin; penicillin beta-lactam";antibiotic target alteration;Strict;53.11;96.39;CARD/RGI
+EC08;Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin;elfamycin antibiotic;antibiotic target alteration;Strict;99.75;96.33;CARD/RGI
+EC08;Escherichia coli cyaA with mutation conferring resistance to fosfomycin;phosphonic acid antibiotic;antibiotic target alteration;Strict;99.29;100.0;CARD/RGI
+EC08;baeR;"aminoglycoside antibiotic; aminocoumarin antibiotic";antibiotic efflux;Strict;96.23;100.0;CARD/RGI
+EC08;Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.61;100.0;CARD/RGI
+EC08;Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;99.07;100.0;CARD/RGI
+EC08;Escherichia coli soxR with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux";Strict;98.7;100.0;CARD/RGI
+EC08;Escherichia coli soxS with mutation conferring antibiotic resistance;"fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics";"antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic";Strict;100.0;100.0;CARD/RGI
