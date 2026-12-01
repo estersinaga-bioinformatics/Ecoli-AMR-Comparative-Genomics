@@ -78,7 +78,7 @@ These findings describe database-based genomic detections and should not be inte
 
 ### Gene presence/absence heatmap
 
-![Gene presence/absence heatmap](figures/gene_presence_absence_heatmap.png)
+![Gene presence/absence heatmap](figures/gene_presence/absence_heatmap.png)
 
 ### AMR features by resistance mechanism
 
