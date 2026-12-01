@@ -78,19 +78,21 @@ This resulted in a matrix containing 78 unique features across eight isolates. D
 
 ### 2.5 Data visualisation
 
-## Figures
+### Figure 1. Number of detected AMR-associated features per isolate
 
-### AMR-associated features per isolate
+![Figure 1](../figures/genes_per_isolate.png)
 
-![AMR-associated features per isolate](figures/genes_per_isolate.png)
+### Figure 2A. Presence/absence heatmap of all 78 features
 
-### Gene presence/absence heatmap
+![Figure 2A](../figures/gene_presence_absence_heatmap.png)
 
-![Gene presence/absence heatmap](figures/gene_presence_absence_heatmap.png)
+### Figure 2B. Features detected in at least two isolates
 
-### AMR features by resistance mechanism
+![Figure 2B](../figures/gene_presence_absence_heatmap_filtered.png)
 
-![AMR features by resistance mechanism](figures/amr_features_by_resistance_mechanism.png)
+### Figure 3. Distribution of features by resistance mechanism
+
+![Figure 3](../figures/amr_features_by_resistance_mechanism.png)
 
 ![AMR-associated features per isolate](figures/genes_per_isolate.png)
 
