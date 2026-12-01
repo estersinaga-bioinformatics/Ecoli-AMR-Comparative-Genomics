@@ -99,5 +99,8 @@ These findings describe database-based genomic detections and should not be inte
 - [Comprehensive Antibiotic Resistance Database (CARD)](https://card.mcmaster.ca/)
 - [Resistance Gene Identifier (RGI)](https://github.com/arpcard/rgi)
 
-For further methodological details and interpretation, see the scientific report in the [`report/`](report/) directory.
+## Full scientific report
 
+The complete scientific report, including the introduction, materials and methods, results, discussion, and conclusion, is available here:
+
+📄 **[Read the full scientific report](report/final_report.md)**
