@@ -78,9 +78,14 @@ This resulted in a matrix containing 78 unique features across eight isolates. D
 
 ### 2.5 Data visualisation
 
-Three figures were prepared:
+![AMR-associated features per isolate](figures/genes_per_isolate.png)
 - Figure 1: Number of unique detected AMR-associated features per isolate.
+
+![Gene presence/absence heatmap](figures/gene_presence_absence_heatmap.png)
 - Figure 2: Presence/absence heatmap of detected features across the eight isolates.
+
+
+![AMR features by resistance mechanism](figures/amr_features_by_resistance_mechanism.png)
 - Figure 3: Distribution of unique features according to their annotated resistance mechanisms.
 
 The figures were generated using the curated results and presence/absence matrix.
@@ -208,4 +213,3 @@ Overall, the analysis demonstrates variation and overlap in CARD-associated geno
 
 ---
 
-**Report note:** This is a working draft based on the project results and literature reviewed so far. Before submission, insert the actual figure files, confirm the exact genome-selection criteria and RGI analysis mode, and verify the CARD/RGI version and settings from your saved records.
