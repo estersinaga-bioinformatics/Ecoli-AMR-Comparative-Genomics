@@ -81,33 +81,18 @@ This resulted in a matrix containing 78 unique features across eight isolates. D
 ### Figure 1. Number of detected AMR-associated features per isolate
 
 ![Figure 1](../figures/genes_per_isolate.png)
+Figure 1. Number of unique antimicrobial resistance (AMR)-associated features detected by CARD/RGI across eight Escherichia coli genome assemblies. Each feature was counted once per isolate based on its Best_Hit_ARO annotation, considering both Perfect and Strict detection categories. 
 
-### Figure 2A. Presence/absence heatmap of all 78 features
+### Figure 2. Presence/absence heatmap of all 78 features
 
-![Figure 2A](../figures/gene_presence_absence_heatmap.png)
-
-### Figure 2B. Features detected in at least two isolates
-
-![Figure 2B](../figures/gene_presence_absence_heatmap_filtered.png)
+![Figure 2](../figures/gene_presence_absence_heatmap.png)
+Figure 2. Presence/absence heatmap of CARD-associated features detected in eight Escherichia coli genome assemblies. Blue indicates detection (1), while white indicates non-detection (0). 
 
 ### Figure 3. Distribution of features by resistance mechanism
 
 ![Figure 3](../figures/amr_features_by_resistance_mechanism.png)
+Figure 3. Distribution of unique CARD AMR-associated features according to their annotated resistance mechanisms. Features associated with multiple mechanisms were counted in each applicable category
 
-![AMR-associated features per isolate](figures/genes_per_isolate.png)
-
-- Figure 1: Number of unique detected AMR-associated features per isolate.
-
-![Gene presence/absence heatmap](figures/gene_presence_absence_heatmap.png)
-
-- Figure 2: Presence/absence heatmap of detected features across the eight isolates.
-
-
-![AMR features by resistance mechanism](figures/amr_features_by_resistance_mechanism.png)
-
-- Figure 3: Distribution of unique features according to their annotated resistance mechanisms.
-
-The figures were generated using the curated results and presence/absence matrix.
 
 ## 3. Results
 
