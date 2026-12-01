@@ -1,1 +1,14 @@
-
+# Comparative Analysis of Antimicrobial Resistance-Associated Genes in *Escherichia coli* Genome Assemblies
+## 1. Introduction
+Antimicrobial resistance (AMR) occurs when microorganisms develop or acquire mechanisms that enable them to survive exposure to antimicrobial agents. Bacteria may carry genes or genetic variations associated with resistance through mechanisms such as antibiotic inactivation, target alteration, target protection, and reduced intracellular antibiotic concentration.
+Escherichia coli is a bacterial species commonly found in the intestinal tract of humans and animals. Although many strains are harmless, some can cause infections. Different E. coli isolates may possess different genetic backgrounds and accessory genes, including features associated with antimicrobial resistance.
+Whole-genome sequencing provides an opportunity to screen bacterial genomes for known AMR-associated features. Bioinformatics tools compare genome sequences against curated databases to identify known resistance-associated genes and mutations. However, database matches represent genomic predictions and do not independently demonstrate gene expression or phenotypic resistance.
+In this project, eight publicly available E. coli genome assemblies were selected from NCBI for comparative analysis. Genome assembly statistics were assessed using QUAST, and AMR-associated features were identified using CARD/RGI. The detected features were curated into a presence/absence matrix to compare their distribution across isolates.
+Research question: Which known AMR-associated genes and features are detected in the selected E. coli genome assemblies, and how do their detection profiles differ between isolates?
+The objectives were to:
+Retrieve and document publicly available E. coli genome assemblies and associated metadata.
+Assess genome assembly statistics using QUAST.
+Identify AMR-associated features using CARD/RGI.
+Construct a gene-by-isolate presence/absence matrix.
+Visualise and compare detected features across isolates.
+Interpret the findings using published scientific literature.
