@@ -86,12 +86,12 @@ Figure 1. Number of unique antimicrobial resistance (AMR)-associated features de
 ### Figure 2. Presence/absence heatmap of all 78 features
 
 ![Figure 2](../figures/gene_presence_absence_heatmap.png)
-Figure 2. Presence/absence heatmap of CARD-associated features detected in eight Escherichia coli genome assemblies. Blue indicates detection (1), while white indicates non-detection (0). 
+Figure 2. Presence/absence heatmap showing the distribution of 78 unique CARD-associated features across the eight *E. coli* genome assemblies. Blue indicates detection (1), while white indicates no detection under the selected CARD/RGI settings (0).
 
 ### Figure 3. Distribution of features by resistance mechanism
 
 ![Figure 3](../figures/amr_features_by_resistance_mechanism.png)
-Figure 3. Distribution of unique CARD AMR-associated features according to their annotated resistance mechanisms. Features associated with multiple mechanisms were counted in each applicable category
+Figure 3. Distribution of unique CARD-associated features according to their annotated resistance mechanisms. Features associated with multiple mechanisms were counted in each applicable category; therefore, the mechanism counts are not mutually exclusive.
 
 
 ## 3. Results
@@ -123,7 +123,6 @@ The number of unique detected features varied between isolates:
 
 EC02 had the highest number of detected features (65), followed by EC08 (58) and EC05 (57). EC03 and EC04 had the lowest counts, with 50 features each.
 
-**Figure 1.** Number of unique AMR-associated features detected by CARD/RGI across eight *E. coli* genome assemblies. Each feature was counted once per isolate based on its `Best_Hit_ARO` annotation, considering Perfect and Strict detection categories.
 
 ### 3.3 Distribution of features across isolates
 
@@ -133,13 +132,11 @@ EC08 had the highest number of isolate-specific features (six), followed by EC02
 
 Examples of isolate-specific annotations included `CTX-M-1`, `sul1`, `aadA`, and `dfrA1` in EC08, and `MCR-1.1` and `sul3` in EC02.
 
-**Figure 2.** Presence/absence heatmap showing the distribution of 78 unique CARD-associated features across the eight *E. coli* genome assemblies. Blue indicates detection (1), while white indicates no detection under the selected CARD/RGI settings (0).
 
 ### 3.4 Distribution by resistance mechanism
 
 The optional mechanism analysis showed that antibiotic efflux was the most frequently represented mechanism, with 49 unique feature-mechanism associations. Other categories included antibiotic target alteration (17), antibiotic inactivation (12), antibiotic target replacement (5), and reduced permeability to antibiotics (2).
 
-**Figure 3.** Distribution of unique CARD-associated features according to their annotated resistance mechanisms. Features associated with multiple mechanisms were counted in each applicable category; therefore, the mechanism counts are not mutually exclusive.
 
 ## 4. Discussion
 
